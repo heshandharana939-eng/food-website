@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Food Zone</title>
+    < style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f8f8f8;
+        }
+        header {
+            background: #ff6b35;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        .container {
+            padding: 30px;
+        }
+        .categories {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .login-box {
+            max-width: 300px;
+            background: white;
+            padding: 20px;
+            margin: 30px auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        input, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+        button {
+            background: #ff6b35;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to Food Zone</h1>
+    <p>Delicious Foods Just For You</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Categories</a>
+    <a href="#">Login</a>
+</nav>
+
+<div class="login-box">
+    <h3>Login / Sign Up</h3>
+    <input type="email" placeholder="Enter Email">
+    <button>Login</button>
+</div>
+
+<div class="container">
+    <h2>Food Categories</h2>
+    <div class="categories">
+        <div class="card">
+            <h3>Sweet Foods</h3>
+            <p>Cakes, Ice Cream, Desserts</p>
+        </div>
+        <div class="card">
+            <h3>Crispy Foods</h3>
+            <p>Fried Chicken, Chips, Snacks</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 Food Zone</p>
+</footer>
+
+</body>
+</html>
